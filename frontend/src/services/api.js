@@ -1,6 +1,6 @@
 import CryptoJS from "crypto-js";
 // const API_URL = 'http://172.20.10.2:3000/api';
-const API_URL = 'http://192.168.1.7:3000/api';
+const API_URL = 'http://192.168.1.13:3000/api';
 
 
 export const apiCheckEmail = async (email) => {

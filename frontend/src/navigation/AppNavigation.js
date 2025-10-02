@@ -13,6 +13,7 @@ import PasswordScreen from '../screens/PasswordScreen';
 import FullnameScreen from '../screens/FullnameScreen';
 import UsernameScreen from '../screens/UsernameScreen';
 import LoginScreen from '../screens/LoginScreen';
+import SettingScreen from '../screens/SettingScreen';
 
 const Stack = createNativeStackNavigator();
 
@@ -130,8 +131,13 @@ export default function AppNavigation() {
               animation: route?.params?.direction === 'left' ? 'slide_from_left' : 'slide_from_right',
             })}
           />
-
-
+          <Stack.Screen
+            name="Setting"
+            component={SettingScreen}
+            options={({ navigation }) => ({
+              headerShown: false   
+            })}
+          />
         </Stack.Navigator>
       </NavigationContainer>
     </GestureHandlerRootView>
